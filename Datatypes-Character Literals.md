@@ -18,3 +18,4 @@ print("a")
 
 
 ## Result
+Thus, the Python program prints the characters `'T'` and `'a'` using character literals.
